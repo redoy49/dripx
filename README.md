@@ -8,8 +8,7 @@
 [![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-green?logo=mongodb)](https://www.mongodb.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**Live Production:** [https://www.gurluxe.store](https://www.gurluxe.store)  
-*(Also accessible via: [https://dripx-kappa.vercel.app](https://dripx-kappa.vercel.app))*
+**Live Production:** [https://dripx-loops.vercel.app/](https://dripx-loops.vercel.app/)
 
 ---
 
@@ -181,7 +180,7 @@ DripX is fully optimized for zero-cost deployment on Vercel's free Hobby tier:
 ### Step 1: Deploy to Vercel
 1. Import your GitHub repository into [Vercel](https://vercel.com/).
 2. Copy your `.env.local` variables into **Project Settings > Environment Variables**.
-3. Set `NEXT_PUBLIC_APP_URL` to your production domain (e.g. `https://www.gurluxe.store`).
+3. Set `NEXT_PUBLIC_APP_URL` to your production domain (e.g. `https://dripx-loops.vercel.app`).
 4. Click **Deploy**.
 
 ### Step 2: Google OAuth Configuration
